@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2016",
+    "module": "commonjs",             /* สำคัญ: ใช้ commonjs สำหรับ Node.js ทั่วไป */
+    "esModuleInterop": true,          /* สำคัญ: ทำให้ใช้ import express from 'express' ได้ */
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "./dist",               /* โฟลเดอร์ปลายทางเมื่อสั่ง build */
+    "rootDir": "./src"                /* โฟลเดอร์ต้นทาง */
+    // "verbatimModuleSyntax": false  /* ถ้ามีบรรทัดนี้ให้ลบออก หรือตั้งเป็น false */
+  }
+}
